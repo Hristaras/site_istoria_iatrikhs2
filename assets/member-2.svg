@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" fill="none" role="img" aria-label="Πορτρέτο μέλους ομάδας 2">
+  <rect width="400" height="460" fill="#F2E9DE"/>
+  <circle cx="200" cy="182" r="126" fill="#C86D51" fill-opacity="0.1"/>
+  <path d="M74 460 C74 345, 124 294, 200 294 C276 294, 326 345, 326 460 Z" fill="#C86D51"/>
+  <path d="M124 214 C122 126, 156 106, 200 106 C244 106, 278 126, 276 214 L286 306 C250 288, 150 288, 114 306 Z" fill="#2A2422"/>
+  <rect x="180" y="248" width="40" height="52" rx="18" fill="#E6C3AC"/>
+  <circle cx="200" cy="198" r="62" fill="#EED0BC"/>
+  <path d="M140 184 C158 144, 236 140, 260 184 C242 152, 162 152, 140 184 Z" fill="#2A2422"/>
+  <circle cx="178" cy="200" r="4" fill="#1F2421"/>
+  <circle cx="222" cy="200" r="4" fill="#1F2421"/>
+  <path d="M186 228 Q200 238 214 228" stroke="#8C5845" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>

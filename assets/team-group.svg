@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" fill="none" role="img" aria-label="Ομαδική εικονογράφηση των 5 μαθητών της ομάδας">
+  <defs>
+    <radialGradient id="bgWarm" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#ECE3D5"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="620" fill="url(#bgWarm)"/>
+  <rect x="28" y="28" width="1144" height="564" rx="14" stroke="#264E49" stroke-opacity="0.16" stroke-width="1.25"/>
+
+  <!-- Διακριτικά διακοσμητικά τόξα στο φόντο -->
+  <circle cx="600" cy="360" r="260" fill="#264E49" fill-opacity="0.05"/>
+  <circle cx="600" cy="360" r="350" stroke="#264E49" stroke-opacity="0.1" stroke-dasharray="5 7"/>
+
+  <!-- Βοτανικά φύλλα στα άκρα -->
+  <g fill="#264E49" fill-opacity="0.18">
+    <path d="M120 480 C90 420, 110 340, 160 280 C150 350, 145 420, 120 480 Z"/>
+    <path d="M1080 480 C1110 420, 1090 340, 1040 280 C1050 350, 1055 420, 1080 480 Z"/>
+  </g>
+
+  <!-- 5 φιγούρες μαθητών μαζί σε ζεστή σύνθεση -->
+  <!-- Μαθητής 1 (Αριστερά) -->
+  <g transform="translate(260, 210)">
+    <path d="M-54 270 C-54 195, -30 165, 0 165 C30 165, 54 195, 54 270 Z" fill="#264E49"/>
+    <circle cx="0" cy="115" r="36" fill="#E8C7B2"/>
+    <path d="M-36 110 C-36 74, -18 68, 0 68 C22 68, 36 80, 36 110 C22 94, -18 92, -36 110 Z" fill="#1F2421"/>
+  </g>
+
+  <!-- Μαθήτρια 2 -->
+  <g transform="translate(430, 185)">
+    <path d="M-58 295 C-58 210, -32 178, 0 178 C32 178, 58 210, 58 295 Z" fill="#C86D51"/>
+    <path d="M-40 124 C-44 76, -24 64, 0 64 C24 64, 44 76, 40 124 L44 166 C26 154, -26 154, -44 166 Z" fill="#2A2624"/>
+    <circle cx="0" cy="122" r="36" fill="#ECCBB6"/>
+  </g>
+
+  <!-- Μαθητής 3 (Κέντρο) -->
+  <g transform="translate(600, 165)">
+    <path d="M-64 315 C-64 220, -36 184, 0 184 C36 184, 64 220, 64 315 Z" fill="#1B3A36"/>
+    <circle cx="0" cy="124" r="39" fill="#E5C1AA"/>
+    <path d="M-38 116 C-40 76, -16 68, 4 70 C28 72, 40 88, 38 118 C20 100, -14 98, -38 116 Z" fill="#1F2421"/>
+    <!-- Γυαλιά -->
+    <circle cx="-13" cy="124" r="9" stroke="#264E49" stroke-width="2" fill="none"/>
+    <circle cx="13" cy="124" r="9" stroke="#264E49" stroke-width="2" fill="none"/>
+    <line x1="-4" y1="124" x2="4" y2="124" stroke="#264E49" stroke-width="2"/>
+  </g>
+
+  <!-- Μαθήτρια 4 -->
+  <g transform="translate(770, 188)">
+    <path d="M-58 292 C-58 210, -32 178, 0 178 C32 178, 58 210, 58 292 Z" fill="#3D6B64"/>
+    <path d="M-38 118 C-40 72, -18 62, 0 62 C22 62, 40 76, 38 122 L38 156 C20 144, -20 144, -38 156 Z" fill="#5A3E31"/>
+    <circle cx="0" cy="120" r="36" fill="#EBCAB5"/>
+  </g>
+
+  <!-- Μαθητής 5 (Δεξιά) -->
+  <g transform="translate(940, 210)">
+    <path d="M-54 270 C-54 195, -30 165, 0 165 C30 165, 54 195, 54 270 Z" fill="#B66349"/>
+    <circle cx="0" cy="115" r="36" fill="#DFB89F"/>
+    <path d="M-36 108 C-34 72, -12 66, 4 68 C26 70, 36 86, 36 110 C18 92, -14 92, -36 108 Z" fill="#23201E"/>
+  </g>
+
+  <!-- Γραμμή βάσης -->
+  <line x1="160" y1="480" x2="1040" y2="480" stroke="#264E49" stroke-opacity="0.28" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Η Ομάδα μας | Ιστορία της Ιατρικής (Διαγωνισμός ΕΚΠΑ)</title>
+  <meta name="description" content="Γνωρίστε τα 5 μέλη της μαθητικής μας ομάδας και τον ρόλο του καθενός στην εργασία για τον διαγωνισμό του ΕΚΠΑ με θέμα την Ιστορία της Ιατρικής.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Μετάβαση στο περιεχόμενο</a>
+
+  <!-- =========================================================
+       ΣΤΑΘΕΡΟ ΜΕΝΟΥ ΠΛΟΗΓΗΣΗΣ (STICKY NAVBAR)
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html#home" class="brand" aria-label="Αρχική σελίδα: Ιστορία της Ιατρικής">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3V21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M8.5 7.5C8.5 5.8 10 5 12 5C14 5 15.5 6 15.5 7.5C15.5 9.2 13.8 10 12 10.6C10.2 11.2 8.5 12.1 8.5 13.8C8.5 15.5 10.1 16.5 12 16.5C13.9 16.5 15.2 15.6 15.5 14.3" stroke="#C86D51" stroke-width="1.6" stroke-linecap="round"/>
+            <circle cx="12" cy="3" r="1.4" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-name">Ιστορία της Ιατρικής</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Κύρια πλοήγηση">
+        <ul class="nav-list">
+          <li><a href="index.html#home" class="nav-link">Αρχική</a></li>
+          <li><a href="index.html#game" class="nav-link">Το Παιχνίδι</a></li>
+          <li><a href="index.html#videos" class="nav-link">Βίντεο</a></li>
+          <li><a href="index.html#interviews" class="nav-link">Συνεντεύξεις</a></li>
+          <li><a href="info.html" class="nav-link">Πληροφορίες</a></li>
+          <li><a href="team.html" class="nav-link is-active" aria-current="page">Η Ομάδα μας</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Άνοιγμα μενού πλοήγησης"
+      >
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav aria-label="Πλοήγηση κινητού">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html#home" class="mobile-nav-link">Αρχική</a></li>
+          <li><a href="index.html#game" class="mobile-nav-link">Το Παιχνίδι</a></li>
+          <li><a href="index.html#videos" class="mobile-nav-link">Βίντεο</a></li>
+          <li><a href="index.html#interviews" class="mobile-nav-link">Συνεντεύξεις</a></li>
+          <li><a href="info.html" class="mobile-nav-link">Πληροφορίες</a></li>
+          <li><a href="team.html" class="mobile-nav-link is-active" aria-current="page">Η Ομάδα μας</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         ΚΕΦΑΛΙΔΑ ΣΕΛΙΔΑΣ ΟΜΑΔΑΣ & ΟΜΑΔΙΚΗ ΦΩΤΟΓΡΑΦΙΑ
+         ========================================================= -->
+    <section class="hero hero-compact" aria-labelledby="team-page-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 id="team-page-title" class="hero-title">Η Ομάδα μας</h1>
+          <p class="hero-description">
+            Πέντε μαθητές της Α' Λυκείου του Homo Educandus Αγωγή που ενώσαμε την περιέργεια, τη δημιουργικότητα και την αγάπη μας για τη βιολογία και την ιστορία στον διαγωνισμό του ΕΚΠΑ.
+          </p>
+        </div>
+
+        <!-- ΕΔΩ ΑΝΤΙΚΑΘΙΣΤΑΤΕ ΤΗΝ ΟΜΑΔΙΚΗ ΦΩΤΟΓΡΑΦΙΑ -->
+        <!-- Αλλάξτε το src="assets/team-group.svg" με τη δική σας φωτογραφία (π.χ. src="assets/omadiki.jpg") -->
+        <figure class="group-photo-stage reveal">
+          <div class="group-photo-frame">
+            <img
+              src="assets/team-group.svg"
+              alt="Ομαδική φωτογραφία των πέντε μελών της μαθητικής μας ομάδας"
+              class="group-photo-img"
+              width="1200"
+              height="620"
+            >
+          </div>
+          <figcaption class="hero-caption">
+            Όλη η ομάδα μαζί κατά την προετοιμασία της εργασίας μας για την Ιστορία της Ιατρικής.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ΤΑ 5 ΜΕΛΗ ΤΗΣ ΟΜΑΔΑΣ (ΦΩΤΟΓΡΑΦΙΑ, ΟΝΟΜΑ & ΡΟΛΟΣ)
+         ========================================================= -->
+    <section class="section section-tinted" aria-labelledby="members-heading">
+      <div class="container">
+        <div class="section-header section-header-centered reveal">
+          <h2 id="members-heading" class="section-title">Τα πέντε μέλη και ο ρόλος μας</h2>
+          <p class="section-intro">
+            Καθένας από εμάς ανέλαβε ένα ξεχωριστό κομμάτι της διαδρομής, από την ιστορική έρευνα μέχρι τη δημιουργία του παιχνιδιού και την επιμέλεια της ιστοσελίδας.
+          </p>
+        </div>
+
+        <!-- ΕΔΩ ΠΡΟΣΘΕΤΕΤΕ ΤΙΣ ΠΡΑΓΜΑΤΙΚΕΣ ΦΩΤΟΓΡΑΦΙΕΣ ΚΑΙ ΤΟΥΣ ΡΟΛΟΥΣ ΤΩΝ 5 ΠΑΙΔΙΩΝ -->
+        <div class="members-showcase">
+          <!-- Μέλος 1 -->
+          <article class="member-card reveal">
+            <div class="member-photo-frame">
+              <img
+                src="assets/member-1.svg"
+                alt="Φωτογραφία μέλους ομάδας: Χρήστος"
+                class="member-photo"
+                width="400"
+                height="460"
+              >
+            </div>
+            <div class="member-body">
+              <h3 class="member-card-name">Χρήστος</h3>
+              <p class="member-card-role">Ιστορική Έρευνα &amp; Συγγραφή</p>
+            </div>
+          </article>
+
+          <!-- Μέλος 2 -->
+          <article class="member-card reveal">
+            <div class="member-photo-frame">
+              <img
+                src="assets/member-3.svg"
+                alt="Φωτογραφία μέλους ομάδας: Αντώνης"
+                class="member-photo"
+                width="400"
+                height="460"
+              >
+            </div>
+            <div class="member-body">
+              <h3 class="member-card-name">Αντώνης</h3>
+              <p class="member-card-role">Σχεδιασμός Παιχνιδιού &amp; Ιστοσελίδας</p>
+            </div>
+          </article>
+
+          <!-- Μέλος 3 -->
+          <article class="member-card reveal">
+            <div class="member-photo-frame">
+              <img
+                src="assets/member-5.svg"
+                alt="Φωτογραφία μέλους ομάδας: Κωνσταντίνος"
+                class="member-photo"
+                width="400"
+                height="460"
+              >
+            </div>
+            <div class="member-body">
+              <h3 class="member-card-name">Κωνσταντίνος</h3>
+              <p class="member-card-role">Επιμέλεια &amp; Μοντάζ Βίντεο</p>
+            </div>
+          </article>
+
+          <!-- Μέλος 4 -->
+          <article class="member-card reveal">
+            <div class="member-photo-frame">
+              <img
+                src="assets/member-4.svg"
+                alt="Φωτογραφία μέλους ομάδας: Παναγιώτης"
+                class="member-photo"
+                width="400"
+                height="460"
+              >
+            </div>
+            <div class="member-body">
+              <h3 class="member-card-name">Παναγιώτης</h3>
+              <p class="member-card-role">Εικαστική Επιμέλεια &amp; Παρουσίαση</p>
+            </div>
+          </article>
+
+          <!-- Μέλος 5 -->
+          <article class="member-card reveal">
+            <div class="member-photo-frame">
+              <img
+                src="assets/member-2.svg"
+                alt="Φωτογραφία μέλους ομάδας: Χρυσάνθη"
+                class="member-photo"
+                width="400"
+                height="460"
+              >
+            </div>
+            <div class="member-body">
+              <h3 class="member-card-name">Χρυσάνθη</h3>
+              <p class="member-card-role">Συνεντεύξεις &amp; Επικοινωνία</p>
+            </div>
+          </article>
+        </div>
+        <!-- ΤΕΛΟΣ ΜΕΛΩΝ ΟΜΑΔΑΣ -->
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ΣΤΟΙΧΕΙΑ ΣΧΟΛΕΙΟΥ & ΕΠΙΣΤΡΟΦΗ ΣΤΗΝ ΑΡΧΙΚΗ
+         ========================================================= -->
+    <section class="section" aria-labelledby="school-heading">
+      <div class="container school-band reveal">
+        <div class="school-band-copy">
+          <h2 id="school-heading" class="section-title">Το σχολείο μας</h2>
+          <p class="section-intro">
+            Homo Educandus Αγωγή, Τάξη Α' Λυκείου, Μάθημα Βιολογίας.
+          </p>
+        </div>
+        <a href="index.html#game" class="btn-primary">Επιστροφή στο παιχνίδι</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-block">
+        <p class="footer-title">Ιστορία της Ιατρικής</p>
+        <p class="footer-note">
+          Μαθητική συμμετοχή στον διαγωνισμό του Εθνικού και Καποδιστριακού Πανεπιστημίου Αθηνών (ΕΚΠΑ).
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Σύνδεσμοι υποσέλιδου">
+        <a href="index.html#home">Αρχική</a>
+        <a href="index.html#game">Το Παιχνίδι</a>
+        <a href="index.html#videos">Βίντεο</a>
+        <a href="index.html#interviews">Συνεντεύξεις</a>
+        <a href="info.html">Πληροφορίες</a>
+        <a href="team.html">Η Ομάδα μας</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

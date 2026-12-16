@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ιστορία της Ιατρικής | Μαθητική Συμμετοχή στον Διαγωνισμό ΕΚΠΑ</title>
+  <meta name="description" content="Μαθητική εργασία για τον διαγωνισμό του ΕΚΠΑ με θέμα την Ιστορία της Ιατρικής: εκπαιδευτικό παιχνίδι, βίντεο, συνεντεύξεις και η ομάδα μας.">
+
+  <!-- Google Fonts: Lora (Serif για τίτλους) & Manrope (Sans-serif για κείμενο) με πλήρη υποστήριξη Ελληνικών -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Μετάβαση στο περιεχόμενο</a>
+
+  <!-- =========================================================
+       ΣΤΑΘΕΡΟ ΜΕΝΟΥ ΠΛΟΗΓΗΣΗΣ (STICKY NAVBAR)
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Αρχική σελίδα: Ιστορία της Ιατρικής">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3V21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M8.5 7.5C8.5 5.8 10 5 12 5C14 5 15.5 6 15.5 7.5C15.5 9.2 13.8 10 12 10.6C10.2 11.2 8.5 12.1 8.5 13.8C8.5 15.5 10.1 16.5 12 16.5C13.9 16.5 15.2 15.6 15.5 14.3" stroke="#C86D51" stroke-width="1.6" stroke-linecap="round"/>
+            <circle cx="12" cy="3" r="1.4" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-name">Ιστορία της Ιατρικής</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Κύρια πλοήγηση">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active">Αρχική</a></li>
+          <li><a href="#game" class="nav-link">Το Παιχνίδι</a></li>
+          <li><a href="#videos" class="nav-link">Βίντεο</a></li>
+          <li><a href="#interviews" class="nav-link">Συνεντεύξεις</a></li>
+          <li><a href="info.html" class="nav-link">Πληροφορίες</a></li>
+          <li><a href="team.html" class="nav-link">Η Ομάδα μας</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Άνοιγμα μενού πλοήγησης"
+      >
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+      </button>
+    </div>
+
+    <!-- Μενού για κινητές συσκευές (Mobile Drawer) -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav aria-label="Πλοήγηση κινητού">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link">Αρχική</a></li>
+          <li><a href="#game" class="mobile-nav-link">Το Παιχνίδι</a></li>
+          <li><a href="#videos" class="mobile-nav-link">Βίντεο</a></li>
+          <li><a href="#interviews" class="mobile-nav-link">Συνεντεύξεις</a></li>
+          <li><a href="info.html" class="mobile-nav-link">Πληροφορίες</a></li>
+          <li><a href="team.html" class="mobile-nav-link">Η Ομάδα μας</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         1. ΑΡΧΙΚΗ ΕΝΟΤΗΤΑ (HERO SECTION)
+         ========================================================= -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title" class="hero-title">Ένα ταξίδι στην Ιστορία της Ιατρικής</h1>
+          <p class="hero-description">
+            Μαθητική εργασία για τον διαγωνισμό του ΕΚΠΑ. Ανακαλύπτουμε μαζί τους ανθρώπους, τις ιδέες και τις στιγμές που διαμόρφωσαν την τέχνη της ίασης.
+          </p>
+          <a href="#game" class="btn-primary">Παίξτε το παιχνίδι μας</a>
+        </div>
+
+        <figure class="hero-stage reveal">
+          <div class="hero-artwork-frame">
+            <img
+              src="assets/hero-exhibit.svg"
+              alt="Εικονογράφηση εμπνευσμένη από την Ιστορία της Ιατρικής με τη Ράβδο του Ασκληπιού, κλαδιά ελιάς, φαρμακευτική φιάλη και στηθοσκόπιο"
+              class="hero-artwork"
+              width="1280"
+              height="720"
+            >
+          </div>
+          <figcaption class="hero-caption">
+            Από την αρχαία παρατήρηση της φύσης έως τη σύγχρονη ιατρική επιστήμη: ένα μαθητικό ψηφιακό αφιέρωμα για τον διαγωνισμό του ΕΚΠΑ.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. ΕΝΟΤΗΤΑ: ΤΟ ΠΑΙΧΝΙΔΙ (ΕΝΣΩΜΑΤΩΜΕΝΟ ΠΑΙΧΝΙΔΙ)
+         ========================================================= -->
+    <section class="section section-tinted" id="game" aria-labelledby="game-title">
+      <div class="container">
+        <div class="section-header section-header-centered reveal">
+          <h2 id="game-title" class="section-title">Το Φιδάκι της Ιστορίας της Ιατρικής</h2>
+          <p class="section-intro">
+            Εμπνευστήκαμε από το αγαπημένο επιτραπέζιο «Φιδάκι» και το μεταμορφώσαμε σε ένα διαδραστικό ταξίδι από την Αρχαιότητα έως το 2026. Ρίξτε το ζάρι, απαντήστε σε ερωτήσεις και ανεβείτε τις σκάλες των μεγάλων ανακαλύψεων.
+          </p>
+        </div>
+
+        <!-- ΕΝΣΩΜΑΤΩΜΕΝΟ ΠΑΙΧΝΙΔΙ ΑΠΟ ΤΟΝ ΦΑΚΕΛΟ game/ -->
+        <div class="game-embed-shell reveal" role="region" aria-label="Το Φιδάκι της Ιστορίας της Ιατρικής">
+          <div class="game-embed-bar">
+            <span class="game-embed-caption">Διαδραστικό επιτραπέζιο (Αρχαιότητα έως 2026)</span>
+            <a href="game/index.html" target="_blank" rel="noopener" class="game-fullscreen-link">
+              Άνοιγμα σε πλήρη οθόνη
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M14 5H19V10M19 5L11 13M10 7H6C5.45 7 5 7.45 5 8V18C5 18.55 5.45 19 6 19H16C16.55 19 17 18.55 17 18V14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+          <div class="game-iframe-wrap">
+            <iframe
+              src="game/index.html"
+              title="Το Φιδάκι της Ιστορίας της Ιατρικής"
+              class="game-iframe"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+        <!-- ΤΕΛΟΣ ΕΝΣΩΜΑΤΩΜΕΝΟΥ ΠΑΙΧΝΙΔΙΟΥ -->
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. ΕΝΟΤΗΤΑ: ΒΙΝΤΕΟ
+         ========================================================= -->
+    <section class="section" id="videos" aria-labelledby="videos-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 id="videos-title" class="section-title">Βίντεο</h2>
+          <p class="section-intro">
+            Η οπτικοακουστική μας δουλειά για την Ιστορία της Ιατρικής. Τα επόμενα βίντεο της ομάδας μας βρίσκονται σε στάδιο προετοιμασίας και θα προστεθούν σύντομα.
+          </p>
+        </div>
+
+        <div class="video-grid">
+          <!-- ΤΟ ΔΙΚΟ ΣΑΣ ΒΙΝΤΕΟ ΑΠΟ GOOGLE DRIVE -->
+          <article class="video-item reveal">
+            <div class="video-frame">
+              <iframe
+                src="https://drive.google.com/file/d/1KKXAJYemN6H0V7UdmwSyM9o5t3rAbbGI/preview"
+                title="Το βίντεο της ομάδας μας"
+                class="video-embed"
+                loading="lazy"
+                allow="autoplay; fullscreen"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="video-meta">
+              <h3 class="item-title">Το βίντεο της ομάδας μας</h3>
+              <p class="item-description">
+                Η δική μας οπτικοακουστική παρουσίαση για την Ιστορία της Ιατρικής.
+              </p>
+            </div>
+          </article>
+
+          <!-- ΕΔΩ ΠΡΟΣΘΕΤΕΤΕ ΤΟ ΒΙΝΤΕΟ #2 ΟΤΑΝ ΕΙΝΑΙ ΕΤΟΙΜΟ -->
+          <article class="video-item reveal">
+            <div class="video-frame">
+              <div class="video-coming-soon" aria-label="Βίντεο 2: Προσεχώς">
+                <span class="play-circle" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                    <path d="M8.5 6.5L18 12L8.5 17.5V6.5Z" fill="currentColor"/>
+                  </svg>
+                </span>
+                <span class="video-coming-soon-label">Προσεχώς</span>
+              </div>
+            </div>
+            <div class="video-meta">
+              <h3 class="item-title">Βίντεο #2 (Προσεχώς)</h3>
+              <p class="item-description">
+                Το νέο μας βίντεο ετοιμάζεται και θα αναρτηθεί σύντομα σε αυτόν τον χώρο.
+              </p>
+            </div>
+          </article>
+
+          <!-- ΕΔΩ ΠΡΟΣΘΕΤΕΤΕ ΤΟ ΒΙΝΤΕΟ #3 ΟΤΑΝ ΕΙΝΑΙ ΕΤΟΙΜΟ -->
+          <article class="video-item reveal">
+            <div class="video-frame">
+              <div class="video-coming-soon" aria-label="Βίντεο 3: Προσεχώς">
+                <span class="play-circle" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                    <path d="M8.5 6.5L18 12L8.5 17.5V6.5Z" fill="currentColor"/>
+                  </svg>
+                </span>
+                <span class="video-coming-soon-label">Προσεχώς</span>
+              </div>
+            </div>
+            <div class="video-meta">
+              <h3 class="item-title">Βίντεο #3 (Προσεχώς)</h3>
+              <p class="item-description">
+                Το νέο μας βίντεο ετοιμάζεται και θα αναρτηθεί σύντομα σε αυτόν τον χώρο.
+              </p>
+            </div>
+          </article>
+
+          <!-- ΕΔΩ ΠΡΟΣΘΕΤΕΤΕ ΤΟ ΒΙΝΤΕΟ #4 ΟΤΑΝ ΕΙΝΑΙ ΕΤΟΙΜΟ -->
+          <article class="video-item reveal">
+            <div class="video-frame">
+              <div class="video-coming-soon" aria-label="Βίντεο 4: Προσεχώς">
+                <span class="play-circle" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                    <path d="M8.5 6.5L18 12L8.5 17.5V6.5Z" fill="currentColor"/>
+                  </svg>
+                </span>
+                <span class="video-coming-soon-label">Προσεχώς</span>
+              </div>
+            </div>
+            <div class="video-meta">
+              <h3 class="item-title">Βίντεο #4 (Προσεχώς)</h3>
+              <p class="item-description">
+                Το νέο μας βίντεο ετοιμάζεται και θα αναρτηθεί σύντομα σε αυτόν τον χώρο.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. ΕΝΟΤΗΤΑ: ΣΥΝΕΝΤΕΥΞΕΙΣ (5 ΠΕΡΙΛΗΨΕΙΣ -> ΞΕΧΩΡΙΣΤΕΣ ΣΕΛΙΔΕΣ)
+         ========================================================= -->
+    <section class="section section-tinted" id="interviews" aria-labelledby="interviews-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 id="interviews-title" class="section-title">Συνεντεύξεις</h2>
+          <p class="section-intro">
+            Οι επιστήμονες και πανεπιστημιακοί με τους οποίους προετοιμάζουμε τις βιντεοσκοπημένες συνεντεύξεις μας. Επιλέξτε κάθε πρόσωπο για να μεταβείτε στη σελίδα της συνέντευξης.
+          </p>
+        </div>
+
+        <!-- ΕΔΩ ΣΥΜΠΛΗΡΩΝΕΤΕ ΤΙΣ ΠΕΡΙΛΗΨΕΙΣ ΟΤΑΝ ΟΛΟΚΛΗΡΩΘΟΥΝ ΟΙ ΣΥΝΕΝΤΕΥΞΕΙΣ -->
+        <div class="interviews-grid">
+          <!-- Συνέντευξη 1: John E. Hall -->
+          <article class="interview-card reveal">
+            <div class="interview-card-photo-wrap">
+              <img
+                src="assets/interviews/john-hall.png"
+                alt="John E. Hall"
+                class="interview-card-photo"
+                loading="lazy"
+              >
+            </div>
+            <div class="interview-card-body">
+              <h3 class="interview-card-name">John E. Hall</h3>
+              <p class="interview-card-summary">
+                Περίληψη της συνέντευξης: θα συμπληρωθεί μόλις ολοκληρωθεί η βιντεοσκοπημένη μας συζήτηση.
+              </p>
+              <a href="interviews/john-hall.html" class="interview-card-link">
+                Μετάβαση στη συνέντευξη
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12H19M13 6L19 12L13 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Συνέντευξη 2: Γεώργιος Π. Πατρινός -->
+          <article class="interview-card reveal">
+            <div class="interview-card-photo-wrap">
+              <img
+                src="assets/interviews/georgios-patrinos.jpg"
+                alt="Γεώργιος Π. Πατρινός"
+                class="interview-card-photo"
+                loading="lazy"
+              >
+            </div>
+            <div class="interview-card-body">
+              <h3 class="interview-card-name">Γεώργιος Π. Πατρινός</h3>
+              <p class="interview-card-summary">
+                Περίληψη της συνέντευξης: θα συμπληρωθεί μόλις ολοκληρωθεί η βιντεοσκοπημένη μας συζήτηση.
+              </p>
+              <a href="interviews/georgios-patrinos.html" class="interview-card-link">
+                Μετάβαση στη συνέντευξη
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12H19M13 6L19 12L13 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Συνέντευξη 3: Κώστας Σταθόπουλος -->
+          <article class="interview-card reveal">
+            <div class="interview-card-photo-wrap">
+              <img
+                src="assets/interviews/kostas-stathopoulos.jpg"
+                alt="Κώστας Σταθόπουλος"
+                class="interview-card-photo"
+                loading="lazy"
+              >
+            </div>
+            <div class="interview-card-body">
+              <h3 class="interview-card-name">Κώστας Σταθόπουλος</h3>
+              <p class="interview-card-summary">
+                Περίληψη της συνέντευξης: θα συμπληρωθεί μόλις ολοκληρωθεί η βιντεοσκοπημένη μας συζήτηση.
+              </p>
+              <a href="interviews/kostas-stathopoulos.html" class="interview-card-link">
+                Μετάβαση στη συνέντευξη
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12H19M13 6L19 12L13 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Συνέντευξη 4: Δημήτρης Βλαστός -->
+          <article class="interview-card reveal">
+            <div class="interview-card-photo-wrap">
+              <img
+                src="assets/interviews/dimitris-vlastos.jpg"
+                alt="Δημήτρης Βλαστός"
+                class="interview-card-photo"
+                loading="lazy"
+              >
+            </div>
+            <div class="interview-card-body">
+              <h3 class="interview-card-name">Δημήτρης Βλαστός</h3>
+              <p class="interview-card-summary">
+                Περίληψη της συνέντευξης: θα συμπληρωθεί μόλις ολοκληρωθεί η βιντεοσκοπημένη μας συζήτηση.
+              </p>
+              <a href="interviews/dimitris-vlastos.html" class="interview-card-link">
+                Μετάβαση στη συνέντευξη
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12H19M13 6L19 12L13 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Συνέντευξη 5: Κωνσταντίνος Στολάκης -->
+          <article class="interview-card reveal">
+            <div class="interview-card-photo-wrap">
+              <img
+                src="assets/interviews/konstantinos-stolakis.jpg"
+                alt="Κωνσταντίνος Στολάκης"
+                class="interview-card-photo"
+                loading="lazy"
+              >
+            </div>
+            <div class="interview-card-body">
+              <h3 class="interview-card-name">Κωνσταντίνος Στολάκης</h3>
+              <p class="interview-card-summary">
+                Περίληψη της συνέντευξης: οι ερωτήσεις μας για τη γηριατρική και την ποιότητα ζωής είναι έτοιμες και η βιντεοσκοπημένη συζήτηση θα προστεθεί σύντομα.
+              </p>
+              <a href="interviews/konstantinos-stolakis.html" class="interview-card-link">
+                Μετάβαση στη συνέντευξη
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12H19M13 6L19 12L13 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Συνέντευξη 6: Doctor Mike -->
+          <article class="interview-card reveal">
+            <div class="interview-card-photo-wrap">
+              <img
+                src="assets/interviews/doctor-mike.jpg"
+                alt="Doctor Mike (Dr. Mikhail Varshavski)"
+                class="interview-card-photo"
+                loading="lazy"
+              >
+            </div>
+            <div class="interview-card-body">
+              <h3 class="interview-card-name">Doctor Mike</h3>
+              <p class="interview-card-summary">
+                Περίληψη της συνέντευξης: θα συμπληρωθεί μόλις ολοκληρωθεί η βιντεοσκοπημένη μας συζήτηση.
+              </p>
+              <a href="interviews/doctor-mike.html" class="interview-card-link">
+                Μετάβαση στη συνέντευξη
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12H19M13 6L19 12L13 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+        <!-- ΤΕΛΟΣ ΣΥΝΕΝΤΕΥΞΕΩΝ -->
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. ΠΡΟΣΚΛΗΣΗ ΠΡΟΣ ΤΗ ΣΕΛΙΔΑ «Η ΟΜΑΔΑ ΜΑΣ»
+         ========================================================= -->
+    <section class="section" aria-labelledby="team-teaser-title">
+      <div class="container team-teaser reveal">
+        <div class="team-teaser-copy">
+          <h2 id="team-teaser-title" class="section-title">Πίσω από την εργασία μας</h2>
+          <p class="section-intro">
+            Γνωρίστε τα πέντε παιδιά της μαθητικής μας ομάδας, δείτε την ομαδική μας φωτογραφία και τον ρόλο που ανέλαβε καθένας μας σε αυτό το ταξίδι.
+          </p>
+        </div>
+        <a href="team.html" class="btn-primary">Γνωρίστε την ομάδα μας</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-block">
+        <p class="footer-title">Ιστορία της Ιατρικής</p>
+        <p class="footer-note">
+          Μαθητική συμμετοχή στον διαγωνισμό του Εθνικού και Καποδιστριακού Πανεπιστημίου Αθηνών (ΕΚΠΑ).
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Σύνδεσμοι υποσέλιδου">
+        <a href="#home">Αρχική</a>
+        <a href="#game">Το Παιχνίδι</a>
+        <a href="#videos">Βίντεο</a>
+        <a href="#interviews">Συνεντεύξεις</a>
+        <a href="info.html">Πληροφορίες</a>
+        <a href="team.html">Η Ομάδα μας</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
